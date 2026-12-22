@@ -1,0 +1,18 @@
+# Original laboratory evidence
+/evidence/
+
+# LibreOffice temporary and lock files
+.~lock.*
+*.tmp
+*.bak
+*~
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+# Preserve original evidence inventory locally
+/analysis/evidence_inventory.md
